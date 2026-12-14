@@ -1,0 +1,8 @@
+.cache/
+__pycache__/
+.venv/
+beatmatch/
+*.mp4
+*.MP4
+*.wav
+*.drp
